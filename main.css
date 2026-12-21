@@ -23,13 +23,19 @@ section{
 .projects_row{
     display: flex;
     flex-direction: row;
-    justify-content: center; /*center images horizontaly*/
-    align-items: center; /*center images vertically*/
     gap: 20px;
+    overflow-x: auto; /*lets projects scroll sidesways*/
+    scroll-snap-type: x mandatory; /*snap on the x axis*/
+}
+.project{
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    scroll-snap-align: center; /*part of the project that lines up*/
+    width: 300px;
 }
 .project_img{
     min-width: 0;
-    padding: 1%;
 }
 #jobs{
     display: flex;
