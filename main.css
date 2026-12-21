@@ -1,7 +1,45 @@
+:root{
+    --royal_navy: #1B2A4A;
+    --royal_blue: #2E5AAC;
+    --powder_blue: #DCE8F7;
+    --off_white: #F8FAFD;
+    --dark_slate: #1F2937;
+    --muted_gold: #C9A227;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+    margin: 0%;
+}
+h2{
+    width: fit-content;
+}
+h2::after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 3px;
+    margin-top: 5px;
+    background-color: var(--muted_gold);
+}
 #header{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    padding-left: 15px;
+    background-color: var(--royal_navy);
+    color: var(--off_white);
+}
+#icons{
+    display: flex;
+    flex-direction: row;
+    gap: 5px; 
+    padding: 15px;
+}
+#icons a{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--powder_blue);
 }
 section{
     margin-bottom: 40px;
@@ -50,4 +88,9 @@ section{
 .job_row_left{
     display: flex;
     flex-direction: column;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
