@@ -6,6 +6,9 @@
     --dark_slate: #1F2937;
     --muted_gold: #C9A227;
 }
+main{
+    padding-inline: 15px; /*padding on both left and right*/
+}
 body{
     font-family: "Montserrat", sans-serif;
     margin: 0%;
@@ -16,7 +19,7 @@ h2{
 h2::after{
     content: "";
     display: block;
-    width: 100%;
+    width: 110%;
     height: 3px;
     margin-top: 5px;
     background-color: var(--muted_gold);
@@ -42,17 +45,21 @@ h2::after{
     background-color: var(--powder_blue);
 }
 section{
-    margin-bottom: 40px;
+    margin-top: 15px;
+    margin-bottom: 15px;
 }
 #about_me {
     display: flex;
     flex-direction: row;
 }
 .about_me_left{
-    flex: 2;
+    margin-right: 20px;
+    text-wrap: wrap;
+    max-width: 860px;
 }
 .about_me_right{
-    flex: 1;
+    margin-left: 20px;
+    width: auto;
 }
 #projects{
     display: flex;
@@ -70,10 +77,23 @@ section{
     flex-shrink: 0;
     flex-direction: column;
     scroll-snap-align: center; /*part of the project that lines up*/
-    width: 300px;
+    text-wrap: wrap;
+    background-color: var(--powder_blue);
+    width: 260px;
+    border-radius: 5%;
+    padding: 20px;
+}
+.project p{
+    margin: 0px;
+    margin-top: 20px;
 }
 .project_img{
     min-width: 0;
+    height: 300px;
+    width: 260px;
+    background-color: var(--royal_blue);
+    opacity: 25%;
+    border-radius: 5%;
 }
 #jobs{
     display: flex;
